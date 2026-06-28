@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan de Vida con Contexto Global</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/night.css">
+  <style>
+    :root {
+      --accent: #e8b24a;
+      --soft: #a8d8a8;
+      --muted: #b0bec5;
+    }
+
+    .reveal h1, .reveal h2 { color: var(--accent); }
+    .reveal h3 { color: var(--soft); }
+
+    .reveal .slides section {
+      text-align: left;
+    }
+
+    .reveal .slides section.center-slide {
+      text-align: center;
+    }
+
+    .stat-box {
+      background: rgba(232, 178, 74, 0.12);
+      border-left: 4px solid var(--accent);
+      padding: 0.6em 1em;
+      margin: 0.4em 0;
+      border-radius: 4px;
+      font-size: 0.85em;
+    }
+
+    .highlight {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .soft {
+      color: var(--soft);
+      font-weight: bold;
+    }
+
+    .step-number {
+      display: inline-block;
+      background: var(--accent);
+      color: #1a1a1a;
+      border-radius: 50%;
+      width: 1.6em;
+      height: 1.6em;
+      line-height: 1.6em;
+      text-align: center;
+      font-weight: bold;
+      margin-right: 0.4em;
+      flex-shrink: 0;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      margin: 0.5em 0;
+      font-size: 0.88em;
+    }
+
+    .tool-card {
+      background: rgba(168, 216, 168, 0.1);
+      border-left: 4px solid var(--soft);
+      padding: 0.5em 0.9em;
+      margin: 0.4em 0;
+      border-radius: 4px;
+      font-size: 0.84em;
+    }
+
+    .section-label {
+      font-size: 0.55em;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: block;
+      margin-bottom: 0.3em;
+    }
+
+    .reveal ul {
+      margin-left: 1em;
+    }
+
+    .reveal ul li {
+      margin: 0.3em 0;
+      font-size: 0.88em;
+    }
+
+    .reveal blockquote {
+      background: rgba(255,255,255,0.05);
+      border-left: 4px solid var(--accent);
+      padding: 0.6em 1em;
+      font-style: italic;
+      font-size: 0.9em;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1em;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--accent);
+      color: #1a1a1a;
+      border-radius: 1em;
+      padding: 0.15em 0.7em;
+      font-size: 0.7em;
+      font-weight: bold;
+      margin: 0.15em;
+      vertical-align: middle;
+    }
+
+    .source {
+      font-size: 0.55em;
+      color: var(--muted);
+      margin-top: 0.3em;
+    }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- ── PORTADA ── -->
+    <section class="center-slide" data-background-gradient="radial-gradient(circle at 30% 40%, #1a2a1a 0%, #0d1117 70%)">
+      <h1 style="font-size:1.8em; line-height:1.2;">
+        Plan de vida<br>en un mundo cambiante
+      </h1>
+      <p style="color:var(--muted); margin-top:1em;">Leyendo el contexto global para tomar mejores decisiones</p>
+      <br>
+      <p style="font-size:0.65em; color:var(--muted);">Latinoamérica · 2026</p>
+    </section>
+
+    <!-- ── AGENDA ── -->
+    <section>
+      <span class="section-label">Agenda</span>
+      <h2>Lo que vamos a ver hoy</h2>
+      <div style="font-size:0.9em;">
+        <div class="step-row"><span class="step-number">1</span><span>Contexto social</span></div>
+        <div class="step-row"><span class="step-number">2</span><span>Contexto económico</span></div>
+        <div class="step-row"><span class="step-number">3</span><span>Contexto tecnológico</span></div>
+        <div class="step-row"><span class="step-number">4</span><span>Contexto geopolítico</span></div>
+        <div class="step-row"><span class="step-number">5</span><span>Proceso práctico de adaptación</span></div>
+        <div class="step-row"><span class="step-number">6</span><span>Herramientas concretas para aplicar</span></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         BLOQUE 0: PREMISA
+    ══════════════════════════════ -->
+    <section>
+      <section>
+        <span class="section-label">Punto de partida</span>
+        <h2>Lo global impacta lo personal</h2>
+        <blockquote>
+          Un plan de vida realista necesita entender el contexto global y planear acorde.
+        </blockquote>
+        <br>
+        <p style="font-size:0.85em;">Entender el mundo <span class="highlight">como es</span> — no como quisiéramos que fuera — permite crear metas más <span class="soft">flexibles</span> y menos frágiles.</p>
+      </section>
+  
+      <section>
+        <span class="section-label">Punto de partida</span>
+        <h2>El propósito personal dentro del mundo</h2>
+        <p style="font-size:0.85em;">La combinación entre lo que sabemos hacer, lo que nos gusta, y lo que el mundo<span class="highlight">necesita</span> nos ayuda a ver dónde encaja nuestro propósito en el mundo.
+        <br>
+        <p style="font-size:0.85em;">Cuando entendemos el entorno, dejamos de planear sobre <span class="soft">fantasías</span> y empezamos a construir sobre opciones más <span class="highlight">realistas</span> y adaptables.</p>
+      </section>
+    </section>
+
+    <!-- ══════════════════════════════
+         BLOQUE 1: SOCIAL
+    ══════════════════════════════ -->
+    <section>
+      <section data-background-gradient="radial-gradient(circle at 70% 30%, #1a1a2e 0%, #0d1117 80%)">
+        <span class="section-label">Dimensión 01</span>
+        <h2>Contexto Social</h2>
+        <p style="font-size:0.85em; color:var(--muted);">Lo que más se siente en la vida cotidiana en Latinoamérica</p>
+      </section>
+
+      <section>
+        <span class="section-label">Social</span>
+        <h3>La pobreza ya no cae al mismo ritmo</h3>
+        <div class="stat-box">
+          <span class="highlight">831 millones</span> de personas vivían con menos de <span class="highlight">$3 al día</span> en 2025.
+          <div class="source">Banco Mundial</div>
+        </div>
+        <br>
+        <ul>
+          <li>La reducción de pobreza extrema se ha <strong>desacelerado</strong> respecto a décadas anteriores</li>
+          <li>La pobreza se concentra cada vez más en contextos de <span class="highlight">fragilidad y conflicto</span></li>
+          <li>Más desigualdad dentro de los países, no solo entre ellos</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-label">Social — ¿qué significa para mi?</span>
+        <h3>Implicaciones personales</h3>
+        <ul>
+          <li>La movilidad social ya no es tan sencilla: requiere <span class="soft">decisiones activas</span></li>
+          <li>Las redes de soporte importan más cuando los sistemas públicos son frágiles</li>
+          <li>La posición relativa en la distribución de ingresos afecta directamente nuestras opciones</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ══════════════════════════════
+         BLOQUE 2: ECONÓMICA
+    ══════════════════════════════ -->
+    <section>
+      <section data-background-gradient="radial-gradient(circle at 20% 60%, #1a2a1a 0%, #0d1117 80%)">
+        <span class="section-label">Dimensión 02</span>
+        <h2>Contexto Económico</h2>
+        <p style="font-size:0.85em; color:var(--muted);">Desaceleración y alta vulnerabilidad a shocks</p>
+      </section>
+
+      <section>
+        <span class="section-label">Económica</span>
+        <h3>Crecimiento moderado con alta incertidumbre</h3>
+        <div class="stat-box">
+          FMI proyecta crecimiento global de <span class="highlight">3.1%</span> en 2026 y <span class="highlight">3.2%</span> en 2027 bajo el escenario base.
+          <div class="source">FMI, World Economic Outlook 2025</div>
+        </div>
+        <br>
+        <ul>
+          <li>Tasas de interés elevadas siguen presionando costos de crédito</li>
+          <li>Alta volatilidad puede afectar <span class="highlight">empleo, inversión y consumo</span></li>
+          <li>Los países emergentes son más vulnerables a shocks externos</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-label">Económica — ¿qué significa para mi?</span>
+        <h3>Implicaciones personales</h3>
+        <ul>
+          <li>Construir un <span class="soft">fondo de emergencia</span> es más crítico que nunca</li>
+          <li>Diversificar fuentes de ingreso para reducir exposición a shocks sectoriales</li>
+          <li>Las decisiones de carrera deben tener en cuenta la dinámica macroeconómica</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ══════════════════════════════
+         BLOQUE 3: TECNOLÓGICA
+    ══════════════════════════════ -->
+    <section>
+      <section data-background-gradient="radial-gradient(circle at 50% 20%, #0d1a2e 0%, #0d1117 80%)">
+        <span class="section-label">Dimensión 03</span>
+        <h2>Contexto Tecnológico</h2>
+        <p style="font-size:0.85em; color:var(--muted);">El "tsunami tecnológico" que está reconfigurando tareas, perfiles y valor económico</p>
+      </section>
+
+      <section>
+        <span class="section-label">Tecnológica</span>
+        <h3>Mercado laboral de dos velocidades</h3>
+        <div class="stat-box">
+          WEF proyecta <span class="highlight">170M</span> nuevos empleos y <span class="highlight">92M</span> desplazados hacia 2030 → saldo neto de <span class="highlight">+78M empleos</span>.
+          <div class="source">World Economic Forum, Future of Jobs 2025</div>
+        </div>
+        <div class="stat-box">
+          Las tareas en roles expuestos a IA tienen <span class="highlight">2.5× más probabilidad</span> de requerir empatía, juicio y creatividad.
+          <div class="source">PwC, 2025</div>
+        </div>
+      </section>
+
+      <section>
+        <span class="section-label">Tecnológica</span>
+        <h3>Más allá de la IA</h3>
+        <ul>
+          <li><span class="pill">Computación cuántica</span> avances significativos en optimización y criptografía</li>
+          <li><span class="pill">Edición genómica</span> CRISPR y aplicaciones médicas aceleradas</li>
+          <li><span class="pill">Interfaces cerebro-máquina</span> primeras aplicaciones clínicas para rehabilitación</li>
+        </ul>
+        <br>
+        <p style="font-size:0.8em; color:var(--muted);">El cambio tecnológico ya no es gradual. Ahora es exponencial.</p>
+      </section>
+
+      <section>
+        <span class="section-label">Tecnológica</span>
+        <img src="Illya.png" alt="Frase de Illya Sutskever"/>
+      </section>
+
+      <section>
+        <span class="section-label">Tecnológica — ¿qué significa para mi?</span>
+        <h3>Implicaciones personales</h3>
+        <ul>
+          <li>Pregunta clave: <span class="highlight">¿qué tan reemplazable es lo que hago hoy?</span></li>
+          <li>Las habilidades humanas (empatía, juicio, creatividad) <span class="soft">están ganando valor</span></li>
+          <li>Aprender a trabajar y co-crear <em>con</em> IA ya no es opcional, es una habilidad necesaria </li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ══════════════════════════════
+         BLOQUE 4: GEOPOLÍTICA
+    ══════════════════════════════ -->
+    <section>
+      <section data-background-gradient="radial-gradient(circle at 80% 50%, #2a1a1a 0%, #0d1117 80%)">
+        <span class="section-label">Dimensión 04</span>
+        <h2>Contexto Geopolítico</h2>
+        <p style="font-size:0.85em; color:var(--muted);">Más intervencionismo, menos soberanía y estabilidad local</p>
+      </section>
+
+      <section>
+        <span class="section-label">Geopolítica</span>
+        <h3>Fragmentación del orden global</h3>
+        <ul>
+          <li>Mayor <span class="highlight">proteccionismo</span> y uso estratégico del comercio</li>
+          <li>Dificultad creciente para sostener acuerdos multilaterales estables</li>
+          <li>UNCTAD anticipa desaceleración del comercio por fragmentación e incertidumbre</li>
+          <li>Avance de la ultraderecha en múltiples países con impacto en política exterior</li>
+          <li>Intervencionismo de EE.UU. como factor de volatilidad regional</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-label">Geopolítica</span>
+        <img src="latam-map.png" alt="mapa de latam"/>
+      </section>
+
+      <section>
+        <span class="section-label">Geopolítica — ¿qué significa para mi?</span>
+        <h3>Implicaciones personales</h3>
+        <ul>
+          <li>Tener un plan de movilidad <span class="highlight">importa más ahora</span> que en años anteriores</li>
+          <li>Diversificar geografía de clientes o empleadores reduce riesgos político</li>
+          <li>Aprender un nuevo idioma para conectar con nuevos aliados y prevenir encasillarse</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ══════════════════════════════
+         BLOQUE 5: HERRAMIENTAS
+    ══════════════════════════════ -->
+    <section>
+      <section data-background-gradient="radial-gradient(circle at 60% 40%, #1a2a1a 0%, #0d1117 80%)">
+        <span class="section-label">Dimensión 06</span>
+        <h2>Herramientas concretas para aplicar</h2>
+        <p style="font-size:0.85em; color:var(--muted);">Acciones que puedes empezar esta semana</p>
+      </section>
+
+      <section>
+        <span class="section-label">Herramientas</span>
+        <h3>Plan de vida versátil</h3>
+        <div class="two-col">
+          <div class="tool-card">
+            <span class="soft">Escenario óptimo</span><br>
+            Todo sale bien. ¿Cuál sería tu objetivo?
+          </div>
+          <div class="tool-card" stye="border-color:var(--accent);">
+            <span style="color:var(--accent);">Escenario moderado</span><br>
+            Crecimiento lento, retrocesos, uno que otro logro.
+          </div>
+        </div>
+        <div class="tool-card" style="margin-top:0.5em; border-color:#e57373;">
+          <span style="color:#e57373;">Escenario difícil</span><br>
+          Pérdida de empleo, crisis regional, shock económico. ¿Qué harías?
+        </div>
+        <br>
+        <p style="font-size:0.8em;">El objetivo no es ser pesimista. Es estar <span class="highlight">preparado</span>.</p>
+      </section>
+
+      <section>
+        <span class="section-label">Herramientas</span>
+        <h3>Metas realistas y escalonadas</h3>
+        <div class="two-col">
+          <div class="stat-box"><strong>6 meses</strong><br>Metas de ajuste inmediato</div>
+          <div class="stat-box"><strong>12 meses</strong><br>Metas de consolidación</div>
+        </div>
+        <div class="stat-box" style="margin-top:0.5em;"><strong>24 meses</strong><br>Metas de transformación con escenarios cambiantes</div>
+        <br>
+        <p style="font-size:0.8em;">Cada horizonte debe tener en cuenta escenarios posibles, no solo el óptimo.</p>
+      </section>
+
+      <section>
+        <span class="section-label">Herramientas</span>
+        <h3>5 habilidades críticas para 2027–2028</h3>
+        <div class="step-row"><span class="step-number">1</span><span><strong>IA aplicada</strong> — usar IA como herramienta de trabajo real</span></div>
+        <div class="step-row"><span class="step-number">2</span><span><strong>Análisis de tendencias</strong> — leer señales antes que el mercado</span></div>
+        <div class="step-row"><span class="step-number">3</span><span><strong>Adaptabilidad</strong> — cambiar de rol/sector/modo sin fricción</span></div>
+        <div class="step-row"><span class="step-number">4</span><span><strong>Pensamiento crítico</strong> — evaluar información en entornos de ruido</span></div>
+        <div class="step-row"><span class="step-number">5</span><span><strong>Aprendizaje continuo</strong> — convertirlo en hábito, no en esfuerzo</span></div>
+      </section>
+
+      <section>
+        <span class="section-label">Herramientas</span>
+        <h3>Planificación flexible</h3>
+        <blockquote>No un sólo plan ideal, sino <span class="soft">rutas alternativas B, C, D</span>.</blockquote>
+        <br>
+        <ul>
+          <li>Es clave en un contexto de fragmentación y shocks</li>
+          <li>Si el plan A se cierra, B debe estar listo para ser implementado</li>
+          <li>La flexibilidad no es falta de dirección; es <span class="soft">inteligencia estratégica</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-label">Herramientas</span>
+        <h3>Presupuesto y red</h3>
+        <div class="tool-card">
+          <strong>Educación continua</strong><br>
+          Destina entre el <span class="highlight">5–10% de tu ingreso</span> a actualización personal. No como regla universal, sino como criterio prudente en un mercado más cambiante.
+        </div>
+        <br>
+        <div class="tool-card">
+          <strong>Red de contactos diversificada</strong><br>
+          Ten personas en <span class="soft">diferentes sectores y geografías</span>. Las oportunidades serán más distribuidas — una red monocultural limita tu radar.
+        </div>
+      </section>
+    </section>
+
+    <section>
+      <span class="section-label">Herramientas</span>
+      <h3>Preguntas clave</h3>
+      <ul>
+        <li>¿Qué trabajo haría incluso si no me pagaran?</li>
+        <li>¿Qué haría con el tiempo si tuvier todas las necesidades cubiertas?</li>
+        <li>¿De qué forma puedo usar mis habilidades y talentos para ayudar a otros?</li>
+      </ul>
+    </section>
+
+    <!-- ── FUENTES ── -->
+    <section>
+      <span class="section-label">Referencias</span>
+      <h2>Fuentes</h2>
+      <ul style="font-size:0.78em; list-style:none; margin:0; padding:0;">
+        <li style="margin-bottom:0.9em;">
+          <span class="soft">FMI</span> — World Economic Outlook, April 2026<br>
+          <a href="https://www.imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026" style="color:var(--muted); word-break:break-all;">imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026</a>
+        </li>
+        <li style="margin-bottom:0.9em;">
+          <span class="soft">UNCTAD</span> — Global Trade Update, March 2026: Reforming Trade Rules to Drive Development<br>
+          <a href="https://unctad.org/publication/global-trade-update-march-2026-reforming-trade-rules-drive-development" style="color:var(--muted); word-break:break-all;">unctad.org/publication/global-trade-update-march-2026-reforming-trade-rules-drive-development</a>
+        </li>
+        <li style="margin-bottom:0.9em;">
+          <span class="soft">PwC</span> — AI Jobs Barometer<br>
+          <a href="https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html" style="color:var(--muted); word-break:break-all;">pwc.com/gx/en/services/ai/ai-jobs-barometer.html</a>
+        </li>
+        <li>
+          <span class="soft">WEF</span> — Future of Jobs Report 2025<br>
+          <a href="https://digital-skills-jobs.europa.eu/en/latest/news/great-skills-reset-wefs-future-jobs-report-2025-catch-22-future-work" style="color:var(--muted); word-break:break-all;">digital-skills-jobs.europa.eu/en/latest/news/great-skills-reset-wefs-future-jobs-report-2025-catch-22-future-work</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ── CIERRE ── -->
+    <section class="center-slide" data-background-gradient="radial-gradient(circle at 50% 50%, #1a2a1a 0%, #0d1117 70%)">
+      <h2>La incertidumbre no desaparece.</h2>
+      <br>
+      <p style="font-size:0.95em;">Pero quien la <span class="highlight">entiende</span> tiene ventaja sobre quien la <span style="color:#e57373;">ignora</span>.</p>
+      <br>
+      <blockquote style="font-size:0.8em;">
+        Diseña un plan que pueda sobrevivir a un mundo que cambia rápido, no uno que asume que todo seguirá igual.
+      </blockquote>
+      <br>
+      <p style="font-size:0.65em; color:var(--muted);">Gracias.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    slideNumber: 'c/t',
+    transition: 'slide',
+    transitionSpeed: 'default',
+    backgroundTransition: 'fade',
+    controls: true,
+    progress: true,
+    center: false,
+    width: 1100,
+    height: 700,
+    margin: 0.08,
+    plugins: [],
+  });
+</script>
+</body>
+</html>
